@@ -19,15 +19,17 @@ keywords:
   - reliability
   - ai-agents
 preferred-citation:
-  type: report
+  type: article
   title: "Stateless Protocol, Stateful Problem: Durability, Retry, and Retention Policy for MCP Tasks"
   authors:
     - family-names: Baby
       given-names: Ajin
       orcid: "https://orcid.org/0009-0007-6190-9516"
-  institution:
-    name: cloudandsre.com
+  journal: "Preprints"
+  publisher:
+    name: Preprints.org
   year: 2026
-  month: 9
-  url: "https://cloudandsre.com/research/stateless-protocol-stateful-problem/"
-  notes: "Preprint, not peer reviewed. Full text: https://ajinb.github.io/research/stateless-protocol-stateful-problem/stateless-protocol-stateful-problem.pdf"
+  month: 12
+  doi: "10.20944/preprints202612.0061.v1"
+  url: "https://www.preprints.org/manuscript/202612.0061"
+  notes: "Preprint, version 0.2, not peer reviewed. Earlier version (v0.1, September 2026): https://cloudandsre.com/research/stateless-protocol-stateful-problem/"
