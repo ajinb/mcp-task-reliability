@@ -230,18 +230,24 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). The core stays dependency-free and clock
 
 ## Paper
 
-This repository is the companion code for the preprint **[Stateless Protocol, Stateful Problem: Durability, Retry, and Retention Policy for MCP Tasks](https://cloudandsre.com/research/stateless-protocol-stateful-problem/)**
-(Ajin Baby, September 2026, not peer reviewed). Full text: [PDF](https://ajinb.github.io/research/stateless-protocol-stateful-problem/stateless-protocol-stateful-problem.pdf) ·
-[paper page](https://ajinb.github.io/research/stateless-protocol-stateful-problem/) · [all papers](https://ajinb.github.io/research/).
+This repository is the companion code for the preprint
+**[Stateless Protocol, Stateful Problem: Durability, Retry, and Retention Policy for MCP Tasks](https://www.preprints.org/manuscript/202612.0061)**
+(Ajin Baby, *Preprints*, December 2026, v0.2, not peer reviewed),
+DOI [10.20944/preprints202612.0061.v1](https://doi.org/10.20944/preprints202612.0061.v1).
+`examples/paper_study.py` reproduces its simulation study (E1–E4), and `live/` its live study (E5);
+`tests/` pins both. The earlier v0.1 (September 2026, simulation study only) remains on
+[cloudandsre.com](https://cloudandsre.com/research/stateless-protocol-stateful-problem/).
 
 ```bibtex
-@techreport{baby2026stateless,
-  title       = {Stateless Protocol, Stateful Problem: Durability, Retry, and Retention Policy for MCP Tasks},
-  author      = {Ajin Baby},
-  year        = {2026},
-  institution = {cloudandsre.com},
-  type        = {Preprint},
-  url         = {https://cloudandsre.com/research/stateless-protocol-stateful-problem/}
+@article{baby2026stateless,
+  title     = {Stateless Protocol, Stateful Problem: Durability, Retry, and Retention Policy for MCP Tasks},
+  author    = {Ajin Baby},
+  journal   = {Preprints},
+  publisher = {Preprints.org},
+  year      = {2026},
+  doi       = {10.20944/preprints202612.0061.v1},
+  url       = {https://www.preprints.org/manuscript/202612.0061},
+  note      = {Preprint, v0.2; not peer reviewed}
 }
 ```
 
